@@ -1,22 +1,13 @@
 {
   "last": {
-    "alfaqaar313": 45087,
+    "alfaqaar313": 45090,
     "alibk3": 42377,
-    "alomhoar": 117114,
+    "alomhoar": 117115,
     "naya_foriraq": 97242,
     "sabrennewss": 232880
   },
-  "rb_pending": [
-    {
-      "n": 0,
-      "t": "اطلاق صواريخ نحو سفن مخالفة في مضيق هرمز مجدداً."
-    }
-  ],
+  "rb_pending": [],
   "sent": [
-    "4c8972a17cf9",
-    "ae83a68adbec",
-    "718f26353b1b",
-    "09ad800d94ac",
     "4c339636bf76",
     "1ccd3bfe9413",
     "d533fa5cd1a5",
@@ -312,6 +303,10 @@
     "f1b203fb173b",
     "8f17ebe5f0a0",
     "f0aedde8c90b",
-    "f3084e7b5e03"
+    "f3084e7b5e03",
+    "2c86fe5baee0",
+    "fae69008548c",
+    "8d257da0cbee",
+    "c7477d6a75fe"
   ]
 }
