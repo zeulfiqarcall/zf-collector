@@ -1,19 +1,13 @@
 {
   "last": {
-    "alfaqaar313": 45285,
+    "alfaqaar313": 45287,
     "alibk3": 42493,
     "alomhoar": 117263,
     "naya_foriraq": 97386,
     "sabrennewss": 233146
   },
-  "rb_pending": [
-    {
-      "n": 0,
-      "t": "ابناء المقاومة الاسلامية حزب الله يلبون دعوة المقاومة الشريفة"
-    }
-  ],
+  "rb_pending": [],
   "sent": [
-    "100d0a977ac7",
     "294c3ad3efdc",
     "fc8f2e6feaaf",
     "b1cd5ee65008",
@@ -312,6 +306,7 @@
     "57d7785877e4",
     "b03b52202f4d",
     "7150852436f5",
-    "9ca6dfcfaf79"
+    "9ca6dfcfaf79",
+    "11ca690de8dd"
   ]
 }
