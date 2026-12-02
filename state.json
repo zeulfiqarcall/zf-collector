@@ -1,18 +1,18 @@
 {
   "last": {
-    "alfaqaar313": 45406,
-    "alibk3": 42567,
-    "alomhoar": 117379,
-    "naya_foriraq": 97483,
+    "alfaqaar313": 45407,
+    "alibk3": 42568,
+    "alomhoar": 117381,
+    "naya_foriraq": 97484,
     "sabrennewss": 233331
   },
-  "rb_pending": [],
+  "rb_pending": [
+    {
+      "n": 0,
+      "t": "التحالف المهزوم يعترف بتعرض جيزان لهجوم يمني."
+    }
+  ],
   "sent": [
-    "2c0d3abd2a23",
-    "6eea524321c6",
-    "c885d1e5923f",
-    "60a53398e458",
-    "2fd1c81f4de8",
     "9bfa690a96db",
     "ed817ea189cb",
     "28663219b30b",
@@ -307,6 +307,11 @@
     "8ad964fa5422",
     "5a90908baa83",
     "c354377f156a",
-    "c18dc1d771ba"
+    "c18dc1d771ba",
+    "2cbec313c6b9",
+    "f01e04baaa45",
+    "4e352f23d66c",
+    "493cb31bd2ac",
+    "fbd21b535a58"
   ]
 }
