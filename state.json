@@ -1,15 +1,13 @@
 {
   "last": {
     "alfaqaar313": 45470,
-    "alibk3": 42602,
-    "alomhoar": 117431,
-    "naya_foriraq": 97518,
+    "alibk3": 42603,
+    "alomhoar": 117432,
+    "naya_foriraq": 97519,
     "sabrennewss": 233360
   },
   "rb_pending": [],
   "sent": [
-    "e7d7540bde79",
-    "936f75140601",
     "aea8f1976a85",
     "c9f8eea5bcd8",
     "27b55032685b",
@@ -307,6 +305,8 @@
     "6ea8fcb9b9f3",
     "1e8036357458",
     "1fe667150251",
-    "104975e34d27"
+    "104975e34d27",
+    "e36783077109",
+    "5e46777722be"
   ]
 }
