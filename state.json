@@ -1,14 +1,18 @@
 {
   "last": {
     "alfaqaar313": 45716,
-    "alibk3": 42718,
+    "alibk3": 42721,
     "alomhoar": 117614,
     "naya_foriraq": 97698,
     "sabrennewss": 233591
   },
-  "rb_pending": [],
+  "rb_pending": [
+    {
+      "n": 0,
+      "t": "استمرار حشود أنصار المقاومة بالقرب من الطريق المؤدي إلى مطار بيروت الدولي."
+    }
+  ],
   "sent": [
-    "e1e5f4dfc547",
     "3b244c5eab2e",
     "6de4633e2a24",
     "02ebe5568675",
@@ -307,6 +311,7 @@
     "2bb6c5de0de6",
     "6bc38b69f75c",
     "8fd0495ac3f7",
-    "5ecf4cc14cb3"
+    "5ecf4cc14cb3",
+    "5f46f4c2786d"
   ]
 }
