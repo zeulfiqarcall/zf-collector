@@ -1,14 +1,18 @@
 {
   "last": {
     "alfaqaar313": 45749,
-    "alibk3": 42748,
+    "alibk3": 42749,
     "alomhoar": 117645,
     "naya_foriraq": 97738,
     "sabrennewss": 233649
   },
-  "rb_pending": [],
+  "rb_pending": [
+    {
+      "n": 0,
+      "t": "تصاعد الدخان من السفينة المستهدفة في مضيق هرمز."
+    }
+  ],
   "sent": [
-    "b5cf302fb34c",
     "0180be0e1849",
     "b7d47d8bb28a",
     "ae842b6f6931",
@@ -307,6 +311,7 @@
     "78be5f3dade6",
     "521203aa7e69",
     "31a9b23fa4c2",
-    "f1809d5afc43"
+    "f1809d5afc43",
+    "d4705115a38f"
   ]
 }
