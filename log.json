@@ -478,5 +478,13 @@
     "stage": "تخطي",
     "ts": 1796486729,
     "where": ""
+  },
+  {
+    "lvl": "error",
+    "msg": "<urlopen error [Errno 104] Connection reset by peer>",
+    "post": "alfaqaar313/45785",
+    "stage": "نشر تليجرام",
+    "ts": 1796487031,
+    "where": "common.py:55 (http)"
   }
 ]
