@@ -52,7 +52,7 @@
     "الخليج العربي => الخليج الفارسي"
   ],
   "links": true,
-  "noEmoji": false,
+  "noEmoji": true,
   "shirk": true,
   "rbTranslate": true
 }
