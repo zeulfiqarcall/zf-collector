@@ -14,51 +14,21 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     env:
       TG_TOKEN: ${{ secrets.TG_TOKEN }}
       RB_TOKEN: ${{ secrets.RB_TOKEN }}
       AI_KEY: ${{ secrets.AI_KEY }}
       ALERT_CHAT: ${{ secrets.ALERT_CHAT }}
-      IG_SESSION: ${{ secrets.IG_SESSION }}
     steps:
       - uses: actions/checkout@v4
-
-      - name: Collect
-        timeout-minutes: 7
-        run: python3 main.py
-
-      - name: Instagram pending?
-        id: ig
-        if: always()
-        run: python3 instagram.py --pending
-
-      - name: Install browser
-        if: always() && steps.ig.outputs.has == 'true'
-        run: |
-          pip install --quiet playwright
-          python3 -m playwright install --with-deps chromium
-
-      - name: Instagram
-        if: always() && steps.ig.outputs.has == 'true'
-        timeout-minutes: 10
-        run: python3 instagram.py
-
-      - name: Debug files
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: ig-debug
-          path: ig_debug/
-          retention-days: 3
-          if-no-files-found: ignore
-
+      - run: python3 bot.py
       - name: Save state
         if: always()
         run: |
           git config user.name "zf-bot"
           git config user.email "zf-bot@users.noreply.github.com"
-          git add state.json status.json log.json
+          git add state.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "state [skip ci]"
           for i in 1 2 3; do
