@@ -1854,5 +1854,21 @@
     "stage": "نشر روبيكا",
     "ts": 1796524241,
     "where": "rubika.py:16 (_post)"
+  },
+  {
+    "lvl": "sent",
+    "msg": "أفاد إعلام أمريكي أن مسؤولاً عسكرياً صرح بأن الصين استخدمت سلاحاً فضائياً لاعترا",
+    "post": "sabrennewss/233700",
+    "stage": "نشر",
+    "ts": 1796524835,
+    "where": ""
+  },
+  {
+    "lvl": "error",
+    "msg": "Expecting value: line 1 column 1 (char 0)",
+    "post": "sabrennewss/233700",
+    "stage": "نشر روبيكا",
+    "ts": 1796524839,
+    "where": "rubika.py:16 (_post)"
   }
 ]
