@@ -15,6 +15,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   run:
@@ -45,3 +46,17 @@ jobs:
             sleep 3
           done
           exit 1
+
+      - name: Delete old workflow runs
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run list \
+            --workflow "$GITHUB_WORKFLOW" \
+            --limit 100 \
+            --json databaseId \
+            --jq '.[20:] | .[].databaseId' |
+          while read -r run_id; do
+            gh run delete "$run_id" --repo "$GITHUB_REPOSITORY" || true
+          done
