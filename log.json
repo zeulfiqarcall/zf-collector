@@ -1838,5 +1838,21 @@
     "stage": "نشر",
     "ts": 1796519428,
     "where": ""
+  },
+  {
+    "lvl": "sent",
+    "msg": "طائرة مقاتلة أمريكية من طراز F-16 أطلقت نداء طوارئ 7700 غرب مضيق هرمز.",
+    "post": "alibk3/42796",
+    "stage": "نشر",
+    "ts": 1796524237,
+    "where": ""
+  },
+  {
+    "lvl": "error",
+    "msg": "Expecting value: line 1 column 1 (char 0)",
+    "post": "alibk3/42796",
+    "stage": "نشر روبيكا",
+    "ts": 1796524241,
+    "where": "rubika.py:16 (_post)"
   }
 ]
