@@ -1,4 +1,6 @@
+
 name: ZF Server
+
 on:
   schedule:
     - cron: "*/5 * * * *"
@@ -6,23 +8,30 @@ on:
   push:
     paths:
       - config.json
+
 concurrency:
   group: zf-server
   cancel-in-progress: false
+
 permissions:
   contents: write
+
 jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+
     env:
       TG_TOKEN: ${{ secrets.TG_TOKEN }}
       RB_TOKEN: ${{ secrets.RB_TOKEN }}
       AI_KEY: ${{ secrets.AI_KEY }}
       ALERT_CHAT: ${{ secrets.ALERT_CHAT }}
+
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+
       - run: python3 bot.py
+
       - name: Save state
         if: always()
         run: |
